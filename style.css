@@ -80,10 +80,9 @@ h1 {
 }
 a[href^="mailto:"],
 a[href^="tel:"] {
-    color:#115fcb;
+    color:#0ba339;
     font-weight: 600;
 }
 a[href^="mailto:"]:hover,
 a[href^="tel:"]:hover {
-color:#0284c7;
-}
+color:#cf0e0e;
