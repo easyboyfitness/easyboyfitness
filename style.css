@@ -78,3 +78,12 @@ h1 {
     font-size: 1.2rem;
     color: #00ff66; /* Neon green accents */
 }
+a[href^="mailto:"],
+a[href^="tel:"] {
+    color:#1f2937;
+    font-weight: 600;
+}
+a[href^="mailto:"]:hover,
+a[href^="tel:"]:hover {
+color:#0284c7;
+}
